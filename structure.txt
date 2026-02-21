@@ -1,0 +1,30 @@
+securesphere/
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+├── includes/
+│   ├── header.php
+│   └── footer.php
+│
+├── data/
+│   ├── messages.txt
+│   └── blog.txt
+│
+├── index.php
+├── about.php
+├── services.php
+├── threat.php
+├── compliance.php
+├── case-studies.php
+├── industries.php
+├── blog.php
+├── careers.php
+├── contact.php
+├── request-audit.php
+├── privacy.php
+├── admin.php
+└── README.txt
